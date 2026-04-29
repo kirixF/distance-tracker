@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#111827</color>
+    <style name="Theme.DistanceTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#42F5C8</item>
+        <item name="colorPrimaryVariant">#2DD4BF</item>
+        <item name="colorOnPrimary">#06221B</item>
+        <item name="colorSecondary">#E94F64</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">#111827</item>
+        <item name="android:navigationBarColor">#111827</item>
+    </style>
+</resources>
